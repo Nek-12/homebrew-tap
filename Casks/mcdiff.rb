@@ -1,6 +1,6 @@
 cask "mcdiff" do
-  version "0.1.2"
-  sha256 "dab5616a06d8429934ee598f70728f5efc31552c526e50ea275c57036be697d2"
+  version "0.1.3"
+  sha256 "4a73fe6cdf69aeeeea36896ea11bf1670a094d7d4c16773c7b97b79e5ffc93ee"
 
   url "https://github.com/Nek-12/mcdiff/releases/download/v#{version}/McDiff-#{version}-macos-universal.zip"
   name "McDiff"
